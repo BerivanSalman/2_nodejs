@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Ayşe Yılmaz",
+    "email": "ayse.yilmaz@example.com",
+    "age": 28,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Mehmet Demir",
+    "email": "mehmet.demir@example.com",
+    "age": 32,
+    "isActive": false
+  },
+  {
+    "id": 3,
+    "name": "Elif Arslan",
+    "email": "elif.arslan@example.com",
+    "age": 24,
+    "isActive": true
+  },
+  {
+    "id": 4,
+    "name": "Kerem Korkmaz",
+    "email": "kerem.korkmaz@example.com",
+    "age": 40,
+    "isActive": true
+  },
+  {
+    "id": 5,
+    "name": "Zeynep Çelik",
+    "email": "zeynep.celik@example.com",
+    "age": 29,
+    "isActive": false
+  },
+  {
+    "id": 6,
+    "name": "Burak Aksoy",
+    "email": "burak.aksoy@example.com",
+    "age": 35,
+    "isActive": true
+  },
+  {
+    "id": 7,
+    "name": "Selin Kaya",
+    "email": "selin.kaya@example.com",
+    "age": 22,
+    "isActive": true
+  },
+  {
+    "id": 8,
+    "name": "Emre Şahin",
+    "email": "emre.sahin@example.com",
+    "age": 31,
+    "isActive": false
+  },
+  {
+    "id": 9,
+    "name": "Derya Polat",
+    "email": "derya.polat@example.com",
+    "age": 27,
+    "isActive": true
+  },
+  {
+    "id": 10,
+    "name": "Oğuzhan Kurt",
+    "email": "oguzhan.kurt@example.com",
+    "age": 45,
+    "isActive": false
+  }
+]

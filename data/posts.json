@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Node.js ile Sunucu Oluşturma",
+    "body": "Node.js kullanarak temel bir HTTP sunucusunun nasıl oluşturulacağını anlatıyoruz.",
+    "authorId": 3,
+    "published": true
+  },
+  {
+    "id": 2,
+    "title": "JavaScript Temelleri",
+    "body": "Değişkenler, fonksiyonlar ve kontrol yapıları hakkında kısa bir rehber.",
+    "authorId": 1,
+    "published": true
+  },
+  {
+    "id": 3,
+    "title": "Frontend Nedir?",
+    "body": "Frontend geliştirmenin temel kavramlarını açıklıyoruz.",
+    "authorId": 7,
+    "published": false
+  },
+  {
+    "id": 4,
+    "title": "Backend’e Giriş",
+    "body": "Backend tarafında kullanılan teknolojilerin kısa bir özeti.",
+    "authorId": 4,
+    "published": true
+  },
+  {
+    "id": 5,
+    "title": "API Nedir?",
+    "body": "API kavramını örneklerle açıklayan bir yazı.",
+    "authorId": 8,
+    "published": true
+  },
+  {
+    "id": 6,
+    "title": "HTML'de Semantik Etiketler",
+    "body": "Semantik etiketlerin web geliştirmedeki rolünü inceliyoruz.",
+    "authorId": 2,
+    "published": false
+  },
+  {
+    "id": 7,
+    "title": "CSS Flexbox Öğreniyorum",
+    "body": "Flexbox yapısını örneklerle anlatan bir rehber.",
+    "authorId": 5,
+    "published": true
+  },
+  {
+    "id": 8,
+    "title": "Express.js nedir?",
+    "body": "Express.js ile küçük bir API kurmayı anlatıyoruz.",
+    "authorId": 10,
+    "published": false
+  },
+  {
+    "id": 9,
+    "title": "Veritabanı Türleri",
+    "body": "SQL ve NoSQL veritabanlarının farkları.",
+    "authorId": 6,
+    "published": true
+  },
+  {
+    "id": 10,
+    "title": "React’e Giriş",
+    "body": "React bileşen yapısının temeli.",
+    "authorId": 9,
+    "published": true
+  }
+]
